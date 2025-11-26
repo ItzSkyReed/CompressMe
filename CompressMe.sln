@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CompressMe.UI", "CompressMe.UI\CompressMe.UI.csproj", "{0ED005DB-93B9-4DC1-BBF0-3C7485758CED}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CompressMe.Core", "CompressMe.Core\CompressMe.Core.csproj", "{12353193-BCE4-4163-85C5-40902A48F42D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CompressMe.ShellExtension", "CompressMe.ShellExtension\CompressMe.ShellExtension.csproj", "{80C8B409-900E-4A4C-BCC6-74C00CA493A7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CompressMe.CLI", "CompressMe.CLI\CompressMe.CLI.csproj", "{388795D8-F8C8-4C43-8447-4EF6D2A30F53}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0ED005DB-93B9-4DC1-BBF0-3C7485758CED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0ED005DB-93B9-4DC1-BBF0-3C7485758CED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0ED005DB-93B9-4DC1-BBF0-3C7485758CED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0ED005DB-93B9-4DC1-BBF0-3C7485758CED}.Release|Any CPU.Build.0 = Release|Any CPU
+		{12353193-BCE4-4163-85C5-40902A48F42D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{12353193-BCE4-4163-85C5-40902A48F42D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{12353193-BCE4-4163-85C5-40902A48F42D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{12353193-BCE4-4163-85C5-40902A48F42D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{80C8B409-900E-4A4C-BCC6-74C00CA493A7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{80C8B409-900E-4A4C-BCC6-74C00CA493A7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{80C8B409-900E-4A4C-BCC6-74C00CA493A7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{80C8B409-900E-4A4C-BCC6-74C00CA493A7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{388795D8-F8C8-4C43-8447-4EF6D2A30F53}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{388795D8-F8C8-4C43-8447-4EF6D2A30F53}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{388795D8-F8C8-4C43-8447-4EF6D2A30F53}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{388795D8-F8C8-4C43-8447-4EF6D2A30F53}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
